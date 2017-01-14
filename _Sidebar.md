@@ -1,3 +1,4 @@
+* Home
 * Users's-Guide
   * Quick Start
     * Make a Simple GUI
