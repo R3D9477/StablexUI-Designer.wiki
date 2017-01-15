@@ -1,0 +1,9 @@
+* Assets/extcls
+* Assets/fonts
+* Assets/frames
+* Assets/graphics
+* Assets/instances
+* Assets/presets
+* Assets/skins
+* Assets/suits
+* Assets/widgets
