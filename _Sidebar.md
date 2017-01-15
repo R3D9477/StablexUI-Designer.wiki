@@ -10,7 +10,7 @@
     * Tab: Designer
     * Tab: Xml
 * [Guide for Developers](Developer's-Guide)
-  * Folders Structure
+  * [Folders Structure](Folders)
   * Code Structure
   * Data Types
   * Classes
