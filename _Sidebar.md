@@ -1,4 +1,4 @@
-* [Home](..)
+* [Home]()
 * [Guide for Users](User's-Guide)
   * Quick Start
     * Make a Simple GUI
