@@ -1,5 +1,5 @@
-* [Home]()
-* [Guide for Users](wiki)
+* [Home](wiki)
+* [Guide for Users](Users's-Guide)
   * Quick Start
     * Make a Simple GUI
     * Make a GUI with Child Windows
