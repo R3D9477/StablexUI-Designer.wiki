@@ -6,4 +6,4 @@ StablexUI-Designer Demo:<br/>
 (https://youtu.be/8SPn3NZE8T4)
 <br/>
 <br/>
-Also video how to make a multiwindow application available at [Quick Start](Quick-Start)
+Also video how to make a multiwindow application available at [Quick Start](Quick-Start).
