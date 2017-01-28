@@ -7,5 +7,5 @@
 * [Guide for Developers](Developer's-Guide)
   * [Folders Structure](Folders)
   * [Code Structure](Code-Structure)
-  * Data Types
+  * [Data Types](Data-Types)
   * Classes
