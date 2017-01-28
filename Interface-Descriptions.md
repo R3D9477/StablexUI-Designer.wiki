@@ -1,7 +1,7 @@
 * Top Menu
-  * <br/>New GUI![New GUI](https://github.com/r3d9u11/StablexUI-Designer/blob/master/StablexUI-Designer/Assets/graphics/tools/new.png) - make a new GUI
-  * Load GUI<br/>![Load GUI](https://github.com/r3d9u11/StablexUI-Designer/blob/master/StablexUI-Designer/Assets/graphics/tools/load.png) - load existing GUI from XML-file
-  * Save GUI<br/>![Save GUI](https://github.com/r3d9u11/StablexUI-Designer/blob/master/StablexUI-Designer/Assets/graphics/tools/save.png) - save current GUI to XML-file
+  * Make a new GUI<br/>![New GUI](https://github.com/r3d9u11/StablexUI-Designer/blob/master/StablexUI-Designer/Assets/graphics/tools/new.png)
+  * Load existing GUI from XML-file<br/>![Load GUI](https://github.com/r3d9u11/StablexUI-Designer/blob/master/StablexUI-Designer/Assets/graphics/tools/load.png)
+  * Save current GUI to XML-file<br/>![Save GUI](https://github.com/r3d9u11/StablexUI-Designer/blob/master/StablexUI-Designer/Assets/graphics/tools/save.png)
 * Tab: Project
   * Main Info<br/>![Main Info](https://github.com/r3d9u11/StablexUI-Designer/blob/master/wiki/tabProject/tabProject_1.png)
   * Sources<br/>![Sources](https://github.com/r3d9u11/StablexUI-Designer/blob/master/wiki/tabProject/tabProject_2.png)
