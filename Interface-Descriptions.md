@@ -2,6 +2,7 @@
   * Make a new GUI<br/>![New GUI](https://github.com/r3d9u11/StablexUI-Designer/blob/master/StablexUI-Designer/Assets/graphics/tools/new.png)
   * Load existing GUI from XML-file<br/>![Load GUI](https://github.com/r3d9u11/StablexUI-Designer/blob/master/StablexUI-Designer/Assets/graphics/tools/load.png)
   * Save current GUI to XML-file<br/>![Save GUI](https://github.com/r3d9u11/StablexUI-Designer/blob/master/StablexUI-Designer/Assets/graphics/tools/save.png)
+
 * Tab: Project
   * Main Info<br/>![Main Info](https://github.com/r3d9u11/StablexUI-Designer/blob/master/wiki/tabProject/tabProject_1.png)
   * Sources<br/>![Sources](https://github.com/r3d9u11/StablexUI-Designer/blob/master/wiki/tabProject/tabProject_2.png)
@@ -15,5 +16,6 @@
   * Widgets of Working Area<br/>![Widgets of Working Area](https://github.com/r3d9u11/StablexUI-Designer/blob/master/wiki/tabDesigner/tabDesigner_5.png)
   * Propertoies List of Selected Widget<br/>![Propertoies List of Selected Widget](https://github.com/r3d9u11/StablexUI-Designer/blob/master/wiki/tabDesigner/tabDesigner_6.png)
   * Property Builder<br/>![Property Builder](https://github.com/r3d9u11/StablexUI-Designer/blob/master/wiki/tabDesigner/tabDesigner_7.png)
+
 * Tab: Xml
   * XML Editor<br/>![XML Editor](https://github.com/r3d9u11/StablexUI-Designer/blob/master/wiki/tabXml/tabXml_1.png)
