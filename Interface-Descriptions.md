@@ -8,7 +8,7 @@
   * ![Presets(Defaults)](https://github.com/r3d9u11/StablexUI-Designer/blob/master/wiki/tabProject/tabProject_3.png)
   * ![Grid](https://github.com/r3d9u11/StablexUI-Designer/blob/master/wiki/tabProject/tabProject_4.png)
 * Tab: Designer
-  * !["Select" and "Delete" mode](https://github.com/r3d9u11/StablexUI-Designer/blob/master/wiki/tabDesigner/tabDesigner_1.png)
+  * "Select" and "Delete" mode<br/>!["Select" and "Delete" mode](https://github.com/r3d9u11/StablexUI-Designer/blob/master/wiki/tabDesigner/tabDesigner_1.png)
   * ![Widget Groups](https://github.com/r3d9u11/StablexUI-Designer/blob/master/wiki/tabDesigner/tabDesigner_2.png)
   * ![Widgets of Selected Group](https://github.com/r3d9u11/StablexUI-Designer/blob/master/wiki/tabDesigner/tabDesigner_3.png)
   * ![Working Area](https://github.com/r3d9u11/StablexUI-Designer/blob/master/wiki/tabDesigner/tabDesigner_4.png)
