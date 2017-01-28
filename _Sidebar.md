@@ -6,6 +6,6 @@
   * [Interface Descriptions](Interface-Descriptions)
 * [Guide for Developers](Developer's-Guide)
   * [Folders Structure](Folders)
-  * Code Structure
+  * [Code Structure](Code-Structure)
   * Data Types
   * Classes
