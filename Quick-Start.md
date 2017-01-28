@@ -1,2 +1,8 @@
-Make a new [simple window with one button](https://youtu.be/ryKw41gfKCU)<br/>
-Than make a new simple child window with message and one button: https://youtu.be/lUy0f2rG3RM
+Make a new simple window with one button<br/>
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/ryKw41gfKCU/0.jpg)]
+(https://youtu.be/ryKw41gfKCU)
+<br/>
+<br/>
+Than make a new simple child window with message and one button<br/>
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/lUy0f2rG3RM/0.jpg)]
+(https://youtu.be/lUy0f2rG3RM)
