@@ -6,7 +6,7 @@
 ####Tab: Project
 * Main Info<br/>![Main Info](https://github.com/r3d9u11/StablexUI-Designer/blob/master/wiki/tabProject/tabProject_1.png)
   * Current GUI Name - the name of the current root widget
-  * Parent - the path to xml-file of parent gui
+  * Parent - the path to xml-file of parent gui (if flag "autoregistration" is checked,then xml-tag of current gui will be inserted at parent xml-node automatically)
   * OpenFL/Lime project - the path to xml-file of current openfl/lime project
 * Sources<br/>![Sources](https://github.com/r3d9u11/StablexUI-Designer/blob/master/wiki/tabProject/tabProject_2.png)
 * Presets(Defaults)<br/>![Presets(Defaults)](https://github.com/r3d9u11/StablexUI-Designer/blob/master/wiki/tabProject/tabProject_3.png)
