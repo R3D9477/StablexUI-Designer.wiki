@@ -8,7 +8,7 @@
   * Current GUI Name - the name of the current root widget
   * Parent - the path to xml-file of parent gui (if flag "autoregistration" is checked,then xml-tag of current gui will be inserted at parent xml-node automatically)
   * OpenFL/Lime project - the path to xml-file of current openfl/lime project
-* Sources<br/>![Sources](https://github.com/r3d9u11/StablexUI-Designer/blob/master/wiki/tabProject/tabProject_2.png)<br/>There can be defined actions with sources of custom widgets
+* Sources<br/>![Sources](https://github.com/r3d9u11/StablexUI-Designer/blob/master/wiki/tabProject/tabProject_2.png)<br/>There can be set actions with sources of custom widgets
   * nothing - nothing to do
   * add sources dir to project - will inserted instruction `<source path="path/to/wgt/src"/>` into your current openfl/lime project
   * copy sources to spec directory - will copied sources of widgets into selected directory
