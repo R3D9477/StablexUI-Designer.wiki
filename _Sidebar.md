@@ -14,7 +14,9 @@
     * [Tab: Designer](Interface-Descriptions#tab-designer)
     * [Tab: Xml](Interface-Descriptions#tab-xml)
 * [Guide for Developers](Developer's-Guide)
-  * [Folders Structure](Folders)
-  * [Code Structure](Code-Structure)
-  * [Data Types](Data-Types)
-  * [Classes](Classes)
+  * [Structure]
+    * [Folders](Folders)
+    * [Data Types](Data-Types)
+    * [Classes](Classes)
+    * [Code and Some Logic](Code-Structure)
+  * [Roadmap and Plans to Development]
