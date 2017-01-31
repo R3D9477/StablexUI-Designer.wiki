@@ -24,7 +24,7 @@
 
 ####Tab: Designer
 * "Select" and "Delete" mode<br/>!["Select" and "Delete" mode](https://github.com/r3d9u11/StablexUI-Designer/blob/master/wiki/tabDesigner/tabDesigner_1.png)
-* Widget Groups<br/>![Widget Groups](https://github.com/r3d9u11/StablexUI-Designer/blob/master/wiki/tabDesigner/tabDesigner_2.png)
+* Groups of Widgets<br/>![Widget Groups](https://github.com/r3d9u11/StablexUI-Designer/blob/master/wiki/tabDesigner/tabDesigner_2.png)
 * Widgets of Selected Group<br/>![Widgets of Selected Group](https://github.com/r3d9u11/StablexUI-Designer/blob/master/wiki/tabDesigner/tabDesigner_3.png)
 * Widgets of Selected Group<br/>![Working Area](https://github.com/r3d9u11/StablexUI-Designer/blob/master/wiki/tabDesigner/tabDesigner_4.png)
 * Widgets of Working Area<br/>![Widgets of Working Area](https://github.com/r3d9u11/StablexUI-Designer/blob/master/wiki/tabDesigner/tabDesigner_5.png)
