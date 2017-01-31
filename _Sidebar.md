@@ -14,7 +14,7 @@
     * [Tab: Designer](Interface-Descriptions#tab-designer)
     * [Tab: Xml](Interface-Descriptions#tab-xml)
 * [Guide for Developers](Developer's-Guide)
-  * [Structure]
+  * [Structure](SUID-Strucure)
     * [Folders](Folders)
     * [Data Types](Data-Types)
     * [Classes](Classes)
