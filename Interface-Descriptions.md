@@ -12,10 +12,10 @@
   * nothing - nothing to do
   * add sources dir to project - will inserted instruction `<source path="path/to/wgt/src"/>` into your current openfl/lime project
   * copy sources to spec directory - will copied sources of widgets into selected directory
-  * make instance - the flag, that talk to need make an instance-file of GUI (to easy access to widgets from project's sources); and select needed template of instance-file from dropdown list
+  * make instance - the flag that talk to need make an instance-file of GUI (to easy access to widgets from project's sources); and select needed template of instance-file from dropdown list
   * instance file - the path to resultant instance-file (better if it will be placed in one directory with Main.hx)
   * instance function - the full name of the instance-function (it will be called in macro-time, see [StablexUI docs](http://ui.stablex.ru/doc/#manual/12_XML_based_classes.html) for more information)
-* Presets(Defaults)<br/>![Presets(Defaults)](https://github.com/r3d9u11/StablexUI-Designer/blob/master/wiki/tabProject/tabProject_3.png)
+* Presets(Defaults)<br/>![Presets(Defaults)](https://github.com/r3d9u11/StablexUI-Designer/blob/master/wiki/tabProject/tabProject_3.png)<br/>StablexUI-Designer using [Presets (Defaults)](http://ui.stablex.ru/doc/#manual/07_Presets(Defaults).html) as GUI-theme; all colors, borders, textures and etc... are defined in presets.<br/>You can change available presets on the fly and prewivew result.<br/>Also flag "Embed assets..." will talk, that needed to insert coincident instructions into current openfl/lime project automatically
 * Grid<br/>![Grid](https://github.com/r3d9u11/StablexUI-Designer/blob/master/wiki/tabProject/tabProject_4.png)
 
 ####Tab: Designer
