@@ -4,7 +4,7 @@ StablexUI-Designer is a graphical designer (builder) for [GUI](https://en.wikipe
 ##About:<br/>
 ####What is StablexUI-Designer?<br/>
 The StablexUI-Designer is a tool, that seek to be simple to using, functionality and flexible for easy and fast creation of GUI as it possible. This is standalone application, because it can be used on all available in StablexUI platforms without dependencies to the some IDE or other external development tools.
-####What is StablexUI-Designer NOT?<br/>
+####What StablexUI-Designer is not?<br/>
 The StablexUI-Designer is not an IDE, it can't check/fix user's errors (errors of haxe-expressions for widget's parameters, errors of xml-markup and etc.), it can't fix badly or ugly appearance of user's interface and etc., or just poorly designed GUI.
 ####Why StablexUI?<br/>
 Because, it is very lightweight library and at moment when I started a development of this project, it was the one library (of several, I've tested), that compiled ALL samples without errors, bugs and excess actions from the first attempt. And this library have a good documentation and a legible source code. Also, I received subsequent help with the library and some fixes very quickly from the author, which helped in the development process and not delayed it.
