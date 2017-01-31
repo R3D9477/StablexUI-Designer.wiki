@@ -18,7 +18,8 @@
 * Presets(Defaults)<br/>![Presets(Defaults)](https://github.com/r3d9u11/StablexUI-Designer/blob/master/wiki/tabProject/tabProject_3.png)<br/>
   * StablexUI-Designer using [Presets (Defaults)](http://ui.stablex.ru/doc/#manual/07_Presets(Defaults).html) as GUI-theme
   * all colors, borders, textures and etc. are defined in presets
-  * you can change available presets on the fly and prewivew result.<br/>Also flag "Embed assets..." will talk, that needed to insert coincident instructions into current openfl/lime project automatically
+  * you can change available presets on the fly and prewivew result
+  * also flag "Embed assets..." will talk, that needed to insert coincident instructions into current openfl/lime project automatically
 * Grid<br/>![Grid](https://github.com/r3d9u11/StablexUI-Designer/blob/master/wiki/tabProject/tabProject_4.png)
 
 ####Tab: Designer
