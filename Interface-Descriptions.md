@@ -1,9 +1,9 @@
-####Top Menu
+##Top Menu
 * Make a new GUI<br/>![New GUI](https://github.com/r3d9u11/StablexUI-Designer/blob/master/StablexUI-Designer/Assets/graphics/tools/new.png)
 * Load existing GUI from XML-file<br/>![Load GUI](https://github.com/r3d9u11/StablexUI-Designer/blob/master/StablexUI-Designer/Assets/graphics/tools/load.png)
 * Save current GUI to XML-file<br/>![Save GUI](https://github.com/r3d9u11/StablexUI-Designer/blob/master/StablexUI-Designer/Assets/graphics/tools/save.png)
 
-####Tab: Project
+##Tab: Project
 * Main Info<br/>![Main Info](https://github.com/r3d9u11/StablexUI-Designer/blob/master/wiki/tabProject/tabProject_1.png)
   * Current GUI Name - the name of the current root widget
   * Parent - the path to xml-file of parent gui (if flag "autoregistration" is checked,then xml-tag of current gui will be inserted at parent xml-node automatically)
@@ -18,7 +18,7 @@
 * Presets(Defaults)<br/>![Presets(Defaults)](https://github.com/r3d9u11/StablexUI-Designer/blob/master/wiki/tabProject/tabProject_3.png)
 * Grid<br/>![Grid](https://github.com/r3d9u11/StablexUI-Designer/blob/master/wiki/tabProject/tabProject_4.png)
 
-####Tab: Designer
+##Tab: Designer
 * "Select" and "Delete" mode<br/>!["Select" and "Delete" mode](https://github.com/r3d9u11/StablexUI-Designer/blob/master/wiki/tabDesigner/tabDesigner_1.png)
 * Widget Groups<br/>![Widget Groups](https://github.com/r3d9u11/StablexUI-Designer/blob/master/wiki/tabDesigner/tabDesigner_2.png)
 * Widgets of Selected Group<br/>![Widgets of Selected Group](https://github.com/r3d9u11/StablexUI-Designer/blob/master/wiki/tabDesigner/tabDesigner_3.png)
@@ -26,5 +26,5 @@
 * Widgets of Working Area<br/>![Widgets of Working Area](https://github.com/r3d9u11/StablexUI-Designer/blob/master/wiki/tabDesigner/tabDesigner_5.png)
 * Propertoies List of Selected Widget<br/>![Propertoies List of Selected Widget](https://github.com/r3d9u11/StablexUI-* Property Builder<br/>![Property Builder](https://github.com/r3d9u11/StablexUI-Designer/blob/master/wiki/tabDesigner/tabDesigner_7.png)
 
-####Tab: Xml
+##Tab: Xml
 * XML Editor<br/>![XML Editor](https://github.com/r3d9u11/StablexUI-Designer/blob/master/wiki/tabXml/tabXml_1.png)
