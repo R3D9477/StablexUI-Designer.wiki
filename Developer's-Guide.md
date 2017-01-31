@@ -1,4 +1,2 @@
-* [Folders Structure](Folders)
-* [Code Structure](Code-Structure)
-* [Data Types](Data-Types)
-* [Classes](Classes)
+* [Structure](SUID-Strucure)
+* [Roadmap and Plans to Development](Roadmap)
